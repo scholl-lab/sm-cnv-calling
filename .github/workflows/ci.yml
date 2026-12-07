@@ -42,7 +42,7 @@ jobs:
 
   test:
     name: Unit, schema, dry-run & e2e tests
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04 # ponytail: ubuntu-26.04 image has no conda; snakemake dry-run calls `conda info`. Drop pin once conda is set up in CI.
     steps:
       - uses: actions/checkout@v4
         with:
